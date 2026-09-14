@@ -2,7 +2,6 @@
 [C#/Blazor] Webpanel built with Blazor using Havit Bootstrap
 
 ## [Video](https://vimeo.com/921474892)
-## Verify @[Telegram](https://t.me/AniWorldReminder_Bot)
 ## [Docker Image for Downloader](https://hub.docker.com/repository/docker/solidprogramming/proxymovdownloadserver/general)
 
 ## Dashboard
